@@ -1,0 +1,6 @@
+# Tested with Python 3.12
+-r requirements-demo.txt
+scikit-learn==1.8.0
+keras==3.16.0
+tensorflow==2.20.0
+pytest==9.2.0

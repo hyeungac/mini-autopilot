@@ -1,0 +1,23 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+
+# Local footage, course samples and generated data
+*.MOV
+*.mov
+*.mp4
+img.png
+*.npy
+*.npz
+*.keras
+*.h5
+checkpoints/
+logs/
+.pytest_cache/
+.ruff_cache/
+artifacts/
+data/
